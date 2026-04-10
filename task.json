@@ -1,0 +1,39 @@
+{
+  "project": "My New Project",
+  "description": "请将这里替换成你的项目简介",
+  "tasks": [
+    {
+      "id": 1,
+      "title": "初始化项目骨架",
+      "description": "创建项目的基础目录和最小可运行结构",
+      "steps": [
+        "根据 architecture.md 确定项目目录结构",
+        "创建基础配置文件",
+        "确保项目可以启动或执行最小验证命令"
+      ],
+      "passes": false
+    },
+    {
+      "id": 2,
+      "title": "实现核心功能闭环",
+      "description": "完成第一个端到端可验证的核心功能",
+      "steps": [
+        "实现最小核心功能",
+        "补齐必要的数据流或接口",
+        "验证用户可以完成一次完整操作"
+      ],
+      "passes": false
+    },
+    {
+      "id": 3,
+      "title": "完善验证与错误处理",
+      "description": "补充测试、异常提示与最终验证流程",
+      "steps": [
+        "补充必要测试或验证脚本",
+        "处理关键错误场景",
+        "运行配置中的 lint/build/test 验证"
+      ],
+      "passes": false
+    }
+  ]
+}

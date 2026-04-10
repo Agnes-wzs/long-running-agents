@@ -1,0 +1,14 @@
+# Progress Log
+
+按以下格式追加每次工作记录，不要覆盖历史内容：
+
+## [Date] - Task: [task title]
+
+### What was done:
+- [具体改动]
+
+### Testing:
+- [验证方式与结果]
+
+### Notes:
+- [后续注意事项或阻塞说明]

@@ -1,0 +1,15 @@
+{
+  "projectName": "My New Project",
+  "projectDir": "app",
+  "projectType": "generic",
+  "packageManager": "",
+  "installCommand": "",
+  "devCommand": "",
+  "buildCommand": "",
+  "lintCommand": "",
+  "testCommand": "",
+  "startDevServer": false,
+  "devServerUrl": "",
+  "requiresBrowserTesting": false,
+  "logDir": "automation-logs"
+}
